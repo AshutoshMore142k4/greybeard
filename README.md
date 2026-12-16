@@ -51,7 +51,7 @@ In Claude Code, run `/legendstack` before a task. Other agents pick it up automa
 
 ## The Four Legends
 
-| | Legend | What LegendStack takes from them |
+| Legend | What LegendStack takes from them |
 |---|---|
 | **Andrej Karpathy**, via Forrest Chang's [andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | The always-on laws: think before coding, simplicity first, surgical diffs, goal-driven execution |
 | **Matt Pocock**, [Skills For Real Engineers](https://github.com/mattpocock/skills) | Grilling, a shared glossary, vertical slices, TDD, deep modules, feedback loops |
