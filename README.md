@@ -128,10 +128,10 @@ Everything lives in one file: [`skills/legendstack/SKILL.md`](./skills/legendsta
 | **3. PLAN** | Go deep, interface first, deep modules, vertical slices, a check for every step |
 | **4. BUILD** | Red, green, refactor, small commits |
 | **5. REVIEW** | Paranoid self-review on spec and standards, blast radius, slop |
-| **6. TEST & SHIP** | Run the real thing, QA edge cases, PR summary with evidence and risk |
+| **6. TEST & SHIP** | Run the real thing, QA edge cases, handoff summary with evidence and risk |
 | **7. Debug playbook** | Reproduce, isolate, root cause, regression test |
-| **8. REFLECT** | What to add to `CLAUDE.md`, `AGENTS.md` or the glossary next time |
-| **Guardrails** | Stops and asks before anything destructive, irreversible, or touching secrets |
+| **8. REFLECT** | What to note in the glossary or a check script for next time |
+| **Guardrails** | Stays inside the project; stops and asks before anything that can't be undone |
 
 ## Credits
 
