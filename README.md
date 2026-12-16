@@ -8,7 +8,7 @@
 
 [![skills.sh](https://skills.sh/b/AshutoshMore142k4/legendstack)](https://skills.sh/AshutoshMore142k4/legendstack)
 [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](./LICENSE)
-[![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%20·%20Codex%20·%20Cursor%20·%20Copilot-ff5a1f.svg)](#installation-30-second-setup)
+[![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%20·%20Codex%20·%20Cursor%20·%20Copilot-555555.svg)](#installation-30-second-setup)
 
 **The engineering instincts of four AI-coding legends, fused into one skill.**
 
@@ -52,11 +52,11 @@ In Claude Code, run `/legendstack` before a task. Other agents pick it up automa
 ## The Four Legends
 
 | | Legend | What LegendStack takes from them |
-|---|---|---|
-| 🧠 | **Andrej Karpathy**, via Forrest Chang's [andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | The always-on laws: think before coding, simplicity first, surgical diffs, goal-driven execution |
-| 🛠️ | **Matt Pocock**, [Skills For Real Engineers](https://github.com/mattpocock/skills) | Grilling, a shared glossary, vertical slices, TDD, deep modules, feedback loops |
-| 🔬 | **Lauren Tan (poteto)**, [pstack](https://github.com/cursor/plugins/tree/main/pstack) | Understand before changing, write less code, a playbook per task type, proof, blast radius |
-| 🚀 | **Garry Tan**, [gstack](https://github.com/garrytan/gstack) | The sprint order: Think → Plan → Build → Review → Test → Ship → Reflect |
+|---|---|
+| **Andrej Karpathy**, via Forrest Chang's [andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | The always-on laws: think before coding, simplicity first, surgical diffs, goal-driven execution |
+| **Matt Pocock**, [Skills For Real Engineers](https://github.com/mattpocock/skills) | Grilling, a shared glossary, vertical slices, TDD, deep modules, feedback loops |
+| **Lauren Tan (poteto)**, [pstack](https://github.com/cursor/plugins/tree/main/pstack) | Understand before changing, write less code, a playbook per task type, proof, blast radius |
+| **Garry Tan**, [gstack](https://github.com/garrytan/gstack) | The sprint order: Think → Plan → Build → Review → Test → Ship → Reflect |
 
 ## Why This Skill Exists
 
@@ -122,7 +122,7 @@ Everything lives in one file: [`skills/legendstack/SKILL.md`](./skills/legendsta
 
 | Section | What it does |
 |---|---|
-| **0. Always-on laws** | Nine rules that apply to every task, including one-line fixes |
+| **0. Always-on laws** | Ten rules that apply to every task, including one-line fixes |
 | **1. Route the task** | Sorts the work (trivial, bug, feature, refactor, perf, investigation, review, large) and picks a playbook |
 | **2. THINK** | Restate, challenge, grill, agree on shared language |
 | **3. PLAN** | Go deep, interface first, deep modules, vertical slices, a check for every step |
@@ -131,7 +131,7 @@ Everything lives in one file: [`skills/legendstack/SKILL.md`](./skills/legendsta
 | **6. TEST & SHIP** | Run the real thing, QA edge cases, PR summary with evidence and risk |
 | **7. Debug playbook** | Reproduce, isolate, root cause, regression test |
 | **8. REFLECT** | What to add to `CLAUDE.md`, `AGENTS.md` or the glossary next time |
-| **Guardrails** | Asks before `rm -rf`, force-push, dropping tables, touching secrets |
+| **Guardrails** | Stops and asks before anything destructive, irreversible, or touching secrets |
 
 ## Credits
 
