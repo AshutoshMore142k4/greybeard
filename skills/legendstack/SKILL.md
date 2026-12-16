@@ -1,6 +1,6 @@
 ---
 name: legendstack
-description: Full software-engineering workflow for building, debugging, refactoring, reviewing and shipping code: think first, grill, design, TDD in vertical slices, prove it works, review, ship.
+description: "Full software-engineering workflow for building, debugging, refactoring, reviewing and shipping code: think first, grill, design, TDD in vertical slices, prove it works, review, ship."
 ---
 
 # LegendStack
