@@ -1,6 +1,6 @@
 # Example: the debug playbook on a real bug
 
-A recorded run of LegendStack's Debug playbook (section 7 of `SKILL.md`) on a small bug. The test output below is real, copied from running `python -m unittest -v` in `debug-demo/`. The fixed code is what is in this folder.
+A recorded run of FourLegends's Debug playbook (section 7 of `SKILL.md`) on a small bug. The test output below is real, copied from running `python -m unittest -v` in `debug-demo/`. The fixed code is what is in this folder.
 
 **Task:** `slugify("Hello,   World!!")` should return `hello-world`.
 

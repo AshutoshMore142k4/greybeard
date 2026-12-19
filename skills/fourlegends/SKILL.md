@@ -1,9 +1,9 @@
 ---
-name: legendstack
+name: fourlegends
 description: "Full software-engineering workflow for building, debugging, refactoring, reviewing and shipping code: think first, grill, design, TDD in vertical slices, prove it works, review, ship."
 ---
 
-# LegendStack
+# FourLegends
 
 **Go deep first. Write less. Prove it. Ship it.**
 
