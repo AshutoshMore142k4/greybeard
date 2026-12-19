@@ -133,6 +133,10 @@ Everything lives in one file: [`skills/legendstack/SKILL.md`](./skills/legendsta
 | **8. REFLECT** | What to note in the glossary or a check script for next time |
 | **Guardrails** | Stays inside the project; stops and asks before anything that can't be undone |
 
+## Proof it works
+
+A recorded run of the Debug playbook on a real bug, with the actual failing and passing test output: [`examples/debug-demo-run.md`](./examples/debug-demo-run.md).
+
 ## Credits
 
 An independent blend of ideas that Andrej Karpathy, Forrest Chang, Matt Pocock, Lauren Tan and Garry Tan shared publicly. The wording is original. LegendStack is not affiliated with or endorsed by any of them. Go star their repos.
