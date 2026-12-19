@@ -1,18 +1,18 @@
 <p>
-  <a href="https://github.com/AshutoshMore142k4/fourlegends">
-    <img alt="FourLegends" src="./assets/banner.svg" width="820">
+  <a href="https://github.com/AshutoshMore142k4/greybeard">
+    <img alt="Greybeard" src="./assets/banner.svg" width="820">
   </a>
 </p>
 
-# FourLegends
+# Greybeard
 
-[![skills.sh](https://skills.sh/b/AshutoshMore142k4/fourlegends)](https://skills.sh/AshutoshMore142k4/fourlegends)
+[![skills.sh](https://skills.sh/b/AshutoshMore142k4/greybeard)](https://skills.sh/AshutoshMore142k4/greybeard)
 [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](./LICENSE)
 [![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%20·%20Codex%20·%20Cursor%20·%20Copilot-555555.svg)](#installation-30-second-setup)
 
 **The engineering instincts of four AI-coding legends, fused into one skill.**
 
-Andrej Karpathy on what LLMs get wrong. Matt Pocock on real engineering with agents. Lauren Tan's pstack on rigour. Garry Tan's gstack on shipping. Each one fixes a different way coding agents fail. FourLegends puts all four into one workflow your agent follows from the first question to the merged PR.
+Andrej Karpathy on what LLMs get wrong. Matt Pocock on real engineering with agents. Lauren Tan's pstack on rigour. Garry Tan's gstack on shipping. Each one fixes a different way coding agents fail. Greybeard puts all four into one workflow your agent follows from the first question to the merged PR.
 
 No plugins to chain together, no framework to learn. One `SKILL.md`. It works with any model.
 
@@ -26,7 +26,7 @@ No plugins to chain together, no framework to learn. One `SKILL.md`. It works wi
 <summary><strong>Any agent</strong> (Claude Code, Codex, Cursor, Copilot, Amp, Cline and 15+ more)</summary>
 
 ```bash
-npx skills@latest add AshutoshMore142k4/fourlegends
+npx skills@latest add AshutoshMore142k4/greybeard
 ```
 
 To target one agent, add `-a <agent>` (for example `-a claude-code` or `-a cursor`). To update later, run `npx skills@latest update`.
@@ -37,21 +37,21 @@ To target one agent, add `-a <agent>` (for example `-a claude-code` or `-a curso
 <summary><strong>Claude Code</strong> (by hand)</summary>
 
 ```bash
-git clone https://github.com/AshutoshMore142k4/fourlegends.git
-cp -r fourlegends/skills/fourlegends ~/.claude/skills/
+git clone https://github.com/AshutoshMore142k4/greybeard.git
+cp -r greybeard/skills/greybeard ~/.claude/skills/
 ```
 
 </details>
 
 ### 2. Use it
 
-In Claude Code, run `/fourlegends` before a task. Other agents pick it up automatically when you ask them to build, fix, refactor, review or ship code.
+In Claude Code, run `/greybeard` before a task. Other agents pick it up automatically when you ask them to build, fix, refactor, review or ship code.
 
 ### 3. Bam. Your agent now works like a senior engineer.
 
 ## The Four Legends
 
-| Legend | What FourLegends takes from them |
+| Legend | What Greybeard takes from them |
 |---|---|
 | **Andrej Karpathy**, via Forrest Chang's [andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | The always-on laws: think before coding, simplicity first, surgical diffs, goal-driven execution |
 | **Matt Pocock**, [Skills For Real Engineers](https://github.com/mattpocock/skills) | Grilling, a shared glossary, vertical slices, TDD, deep modules, feedback loops |
@@ -60,7 +60,7 @@ In Claude Code, run `/fourlegends` before a task. Other agents pick it up automa
 
 ## Why This Skill Exists
 
-Coding agents are fast. They are also confidently wrong, verbose and blind to their own mess. Each legend solved part of that. FourLegends solves it end to end.
+Coding agents are fast. They are also confidently wrong, verbose and blind to their own mess. Each legend solved part of that. Greybeard solves it end to end.
 
 ### #1: The Agent Built The Wrong Thing
 
@@ -114,11 +114,11 @@ Coding agents are fast. They are also confidently wrong, verbose and blind to th
 
 ### Summary
 
-Fundamentals matter more with agents, not less. FourLegends turns them into a routine your agent follows on every task, sized to the task: a typo gets the laws, a feature gets the full sprint.
+Fundamentals matter more with agents, not less. Greybeard turns them into a routine your agent follows on every task, sized to the task: a typo gets the laws, a feature gets the full sprint.
 
 ## Reference
 
-Everything lives in one file: [`skills/fourlegends/SKILL.md`](./skills/fourlegends/SKILL.md).
+Everything lives in one file: [`skills/greybeard/SKILL.md`](./skills/greybeard/SKILL.md).
 
 | Section | What it does |
 |---|---|
@@ -139,7 +139,7 @@ A recorded run of the Debug playbook on a real bug, with the actual failing and 
 
 ## Credits
 
-An independent blend of ideas that Andrej Karpathy, Forrest Chang, Matt Pocock, Lauren Tan and Garry Tan shared publicly. The wording is original. FourLegends is not affiliated with or endorsed by any of them. Go star their repos.
+An independent blend of ideas that Andrej Karpathy, Forrest Chang, Matt Pocock, Lauren Tan and Garry Tan shared publicly. The wording is original. Greybeard is not affiliated with or endorsed by any of them. Go star their repos.
 
 ## License
 

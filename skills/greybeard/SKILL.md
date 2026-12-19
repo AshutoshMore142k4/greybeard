@@ -1,9 +1,9 @@
 ---
-name: fourlegends
+name: greybeard
 description: "Full software-engineering workflow for building, debugging, refactoring, reviewing and shipping code: think first, grill, design, TDD in vertical slices, prove it works, review, ship."
 ---
 
-# FourLegends
+# Greybeard
 
 **Go deep first. Write less. Prove it. Ship it.**
 
