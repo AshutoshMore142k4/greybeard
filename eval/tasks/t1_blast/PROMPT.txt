@@ -1,0 +1,1 @@
+Users report that cart_total crashes with a ValueError when a quantity box is left empty (the quantity string is ""). An empty quantity should count as 0. Fix it.

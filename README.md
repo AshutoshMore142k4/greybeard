@@ -122,20 +122,16 @@ Everything lives in one file: [`skills/greybeard/SKILL.md`](./skills/greybeard/S
 
 | Section | What it does |
 |---|---|
-| **0. Always-on laws** | Ten rules that apply to every task, including one-line fixes |
-| **1. Route the task** | Sorts the work (trivial, bug, feature, refactor, perf, investigation, review, large) and picks a playbook |
-| **2. THINK** | Restate, challenge, grill, agree on shared language |
-| **3. PLAN** | Go deep, interface first, deep modules, vertical slices, a check for every step |
-| **4. BUILD** | Red, green, refactor, small commits |
-| **5. REVIEW** | Paranoid self-review on spec and standards, blast radius, slop |
-| **6. TEST & SHIP** | Run the real thing, QA edge cases, handoff summary with evidence and risk |
-| **7. Debug playbook** | Reproduce, isolate, root cause, regression test |
-| **8. REFLECT** | What to note in the glossary or a check script for next time |
-| **Guardrails** | Stays inside the project; stops and asks before anything that can't be undone |
+| **Laws** | Nine rules for every task, including one-line fixes: think first, read callers, fix root causes, write less, surgical diffs, prove it |
+| **Size the process** | Trivial, bug, feature, refactor, performance or investigation, each with its own short routine |
+| **Before you say done** | Review your own diff, run the real thing, hand off with evidence, risk and what is not done |
+| **Style** | Lead with the result, no filler |
+
+About 3 KB, so it costs little context on every task.
 
 ## Proof it works
 
-A recorded run of the Debug playbook on a real bug, with the actual failing and passing test output: [`examples/debug-demo-run.md`](./examples/debug-demo-run.md).
+I ran the skill headless against the same small tasks with and without it, graded by hidden tests. On the one task with a shared-helper trap it went from 0 of 2 to 3 of 3. On the other three tasks it made no difference. Small sample, honest write-up: [`eval/RESULTS.md`](./eval/RESULTS.md). A recorded debug run with real test output is in [`examples/debug-demo-run.md`](./examples/debug-demo-run.md).
 
 ## Credits
 

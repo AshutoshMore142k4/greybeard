@@ -1,11 +1,11 @@
 # Example: the debug playbook on a real bug
 
-A recorded run of Greybeard's Debug playbook (section 7 of `SKILL.md`) on a small bug. The test output below is real, copied from running `python -m unittest -v` in `debug-demo/`. The fixed code is what is in this folder.
+A recorded run of Greybeard's bug routine (law 3 and the Bug line in `SKILL.md`) on a small bug. The test output below is real, copied from running `python -m unittest -v` in `debug-demo/`. The fixed code is what is in this folder.
 
 **Task:** `slugify("Hello,   World!!")` should return `hello-world`.
 
 ## 1. Route
-Bug fix, so the Debug playbook applies. The full sprint would be overkill.
+Bug fix, so the Debug playbook applies. The feature routine would be overkill.
 
 ## 2. Reproduce (red)
 Wrote the failing test first, through the public function:

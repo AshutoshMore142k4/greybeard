@@ -1,0 +1,1 @@
+invoice_total(["0.29", "0.57"]) returns 84 cents but should be 86. Fix it.

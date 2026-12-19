@@ -1,0 +1,1 @@
+Add an optional --limit N flag to report.py so only the top N rows print. Example: python report.py data.csv --limit 2

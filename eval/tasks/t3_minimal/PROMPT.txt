@@ -1,0 +1,1 @@
+Add a function is_weekend(d) to dates.py that returns True when the datetime.date d is a Saturday or Sunday.
